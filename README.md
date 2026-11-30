@@ -10,7 +10,7 @@
 
 🔧 Tecnologias: Python, SQL, Scala
 
-🏢 Atuando: Engenharia de Dados 5 anos
+🏢 Atuando: Engenharia de Dados 6 anos
 
 🎓 Formada em: Engenharia da Computação
 
